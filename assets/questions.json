@@ -1,0 +1,171 @@
+[
+  
+  {
+    "question": "Introduction Circle",
+    "sub_options": {
+      "A": "Said own name and friend's name",
+      "B": "Could not say both own name and friend's name"
+    }
+  },
+  {
+    "question": "Identify Emotions",
+    "sub_options": {
+      "A": "Able to recognize all 3 emotions and respond to at least 1 question",
+      "B": "Unable to complete"
+    }
+  },
+  {
+    "question": "Throw and Catch a Ball",
+    "sub_options": {
+      "A": "Could throw and catch both",
+      "B": "Could not throw and catch"
+    }
+  },
+  {
+    "question": "Running and Walking",
+    "sub_options": {
+      "A": "Able to complete all tasks",
+      "B": "Unable to complete all tasks or did only some of them"
+    }
+  },
+  {
+    "question": "Follow the Instructions",
+    "sub_options": {
+      "A": "Able to complete the tasks",
+      "B": "Unable to complete the task"
+    }
+  },
+  {
+    "question": "Identify : Touch and Feel",
+    "sub_options": {
+      "A": "Able to recognize accurately",
+      "B": "Unable to recognize accurately"
+    }
+  },
+  {
+    "question": "Identify : Quantity and Size",
+    "sub_options": {
+      "A": "Able to recognize accurately",
+      "B": "Unable to recognize accurately"
+    }
+  },
+  {
+    "question": "Sorting based on shape and colour",
+    "sub_options": {
+      "A": "Able to identify shapes correctly",
+      "B": "Unable to identify"
+    }
+  },
+  {
+    "question": "Sorting based on colour",
+    "sub_options": {
+      "A": "Able to identify colors correctly",
+      "B": "Unable to identify"
+    }
+  },
+  {
+    "question": "Counting and Matching",
+    "sub_options": {
+      "A": "Able to place all 3 cards correctly",
+      "B": "Unable to place all"
+    }
+  },
+  {
+    "question": "Guess the Sound",
+    "sub_options": {
+      "A": "Able to identify all sounds correctly",
+      "B": "Unable to identify all"
+    }
+  },
+  {
+    "question": "Picture Comprehension (Preference)",
+    "sub_options": {
+      "A": "Able to choose a picture",
+      "B": "Unable to make a preference/choice"
+    }
+  },
+  {
+    "question": "Picture Comprehension (Memory)",
+    "sub_options": {
+      "A": "Able to recall things not directly in view",
+      "B": "Unable to recall"
+    }
+  },
+  {
+    "question": "Picture Comprehension (Engagement/Appreciation)",
+    "sub_options": {
+      "A": "Able to give at least 1 meaningful response on the chosen picture",
+      "B": "Unable to respond"
+    }
+  },
+  {
+    "question": "What is it for?",
+    "sub_options": {
+      "A": "Able to correctly state the use",
+      "B": "Unable to state the use correctly"
+    }
+  },
+  {
+    "question": "Daily Routine",
+    "sub_options": {
+      "A": "Able to arrange the cards in order",
+      "B": "Unable to arrange cards in order"
+    }
+  },
+  {
+    "question": "Colouring",
+    "sub_options": {
+      "A": "Able to hold crayons and use colours",
+      "B": "Unable to hold or use"
+    }
+  },
+  {
+    "question": "Storytelling",
+    "sub_options": {
+      "A": "Responded to teacher's question correctly",
+      "B": "Did not respond or incorrect response"
+    }
+  },
+  {
+    "question": "Children's General Engagement Questions: Which of the following statements best describes when children wash their hands?",
+    "options": {
+      "A": "Most children demonstrate handwashing after using the toilet and before eating. (Example: all children are brought to wash hands before snack time)",
+      "B": "Some children but not all demonstrate handwashing after using the toilet and before eating. (Example: some children wash hands after using bathroom but not all or no organized handwashing time)",
+      "C": "Children do not demonstrate handwashing with soap/ash and water after using the toilet and before eating."
+    }
+  },
+  {
+    "question": "Which of the statements best describes children's interaction and cooperation with one another?",
+    "options": {
+      "A": "Children consistently demonstrated cooperation and respect for one another by sharing toys, involving each other in play, and helping each other complete tasks",
+      "B": "While most children demonstrated cooperation, some other children were excluded or ignored",
+      "C": "Few children engage and play with others, while most of them play alone and show little to no interaction"
+    }
+  },
+  {
+    "question": "Which of the following statements best describes how engaged the children were during the whole day of observation?",
+    "options": {
+      "A": "Most children were actively engaged in activities throughout the day.",
+      "B": "Some children were distracted throughout the day and required additional prompting to participate, while others were actively participating in activities",
+      "C": "Most children required constant prompting to participate in the activiti es"
+    }
+  },
+  {
+    "question": "Are the children able to sustain attention on short tasks that engage them for 5-10 minutes?",
+    "options": {
+      "A": "Most children were able to sustain attention for 5-10 minutes on a task with minimal probing from the teacher",
+      "B": "While most children were able to sustain attention, some were constantly fidgeting and running around",
+      "C": "Most children couldn't sustain attention on a task for even 5 minutes"
+    }
+  },
+  {
+    "question": "Based on the visit, how would you best describe children's behaviour of waiting for their turn?",
+    "options": {
+      "A": "Most children waited for their turn without causing disruptions",
+      "B": "Some children waited patiently, but others caused disruptions by cutting lines, making noise, and refusing to wait",
+      "C": "Most children struggled to wait for their turn and caused disruptions"
+    }
+  }
+
+ 
+]
